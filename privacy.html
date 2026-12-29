@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — NotionCleanPDF</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        max-width: 720px;
+        margin: 48px auto;
+        padding: 0 20px;
+        color: #1f2937;
+        line-height: 1.65;
+      }
+      h1 {
+        font-size: 28px;
+        margin-bottom: 6px;
+        color: #111827;
+      }
+      .updated {
+        color: #6b7280;
+        font-size: 14px;
+        margin-bottom: 28px;
+      }
+      h2 {
+        font-size: 18px;
+        margin-top: 28px;
+        margin-bottom: 8px;
+        color: #111827;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy for NotionCleanPDF</h1>
+    <p class="updated">Last updated: December 29, 2026</p>
+
+    <p>
+      <strong>NotionCleanPDF</strong> is designed with strict privacy by default. The extension operates
+      <strong>100% locally</strong> inside your Chrome browser and does not collect, transmit, store, or sell
+      any personal data or Notion page content.
+    </p>
+
+    <h2>1. Data We Do Not Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect or transmit the content, titles, URLs, images, or databases of your Notion pages.</li>
+      <li>We do <strong>not</strong> require user accounts, sign-in, or Notion API/OAuth tokens.</li>
+      <li>We do <strong>not</strong> use third-party analytics, tracking pixels, telemetry, or advertising SDKs.</li>
+    </ul>
+
+    <h2>2. Local Preferences Storage</h2>
+    <p>
+      NotionCleanPDF uses Chrome's built-in <code>chrome.storage.local</code> API solely to remember your
+      formatting preferences (such as paper size, orientation, margins, scale, and toggle options) on your
+      own device. This data never leaves your browser.
+    </p>
+
+    <h2>3. How Permissions Are Used</h2>
+    <ul>
+      <li><strong>Notion Host Permissions</strong> (<code>notion.so</code>, <code>app.notion.com</code>, <code>*.notion.site</code>): Used strictly on your device to read page layout geometry and render a clean print snapshot when you click "Export Clean PDF".</li>
+      <li><strong>activeTab &amp; scripting</strong>: Used solely to attach to your currently open Notion tab when you invoke the extension popup.</li>
+      <li><strong>storage</strong>: Used solely to persist your local UI settings.</li>
+    </ul>
+
+    <h2>4. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact the developer via the support
+      section on the Chrome Web Store listing page.
+    </p>
+  </body>
+</html>
